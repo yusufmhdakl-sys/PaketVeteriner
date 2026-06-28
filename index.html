@@ -1,0 +1,1291 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Pakvet Veteriner Kliniği – Bayrampaşa, İstanbul. Dostlarınızın sağlığı bizim önceliğimiz. 7/24 acil veteriner hizmeti, genel muayene, cerrahi, aşılama ve daha fazlası." />
+  <meta name="keywords" content="veteriner, veteriner kliniği, Bayrampaşa, İstanbul, Pakvet, evcil hayvan, köpek, kedi, veteriner hekim" />
+  <meta name="author" content="Pakvet Veteriner Kliniği" />
+  <meta property="og:title" content="Pakvet Veteriner Kliniği" />
+  <meta property="og:description" content="Dostlarınızın sağlığı bizim önceliğimiz. 7/24 acil veteriner hizmeti, Bayrampaşa İstanbul." />
+  <meta property="og:type" content="website" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://cdnjs.cloudflare.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://cdnjs.cloudflare.com; font-src 'self' https://fonts.gstatic.com https://cdnjs.cloudflare.com; img-src 'self' data: https://images.unsplash.com https://www.google.com https://maps.googleapis.com https://maps.gstatic.com; frame-src https://www.google.com https://maps.google.com; connect-src 'self';" />
+  <title>Pakvet Veteriner Kliniği | Bayrampaşa, İstanbul</title>
+
+  <!-- Google Fonts: Poppins -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,400&display=swap" rel="stylesheet" />
+
+  <!-- Font Awesome 6 -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+  <style>
+    /* ============================================================
+       CSS CUSTOM PROPERTIES
+    ============================================================ */
+    :root {
+      --burgundy:        #8B1A2B;
+      --burgundy-dark:   #6A1221;
+      --burgundy-light:  #A8293B;
+      --white:           #FFFFFF;
+      --off-white:       #F8F8F8;
+      --pink-accent:     #F2D4D7;
+      --pink-light:      #FAF0F1;
+      --text-dark:       #2C2C2C;
+      --text-mid:        #555555;
+      --text-light:      #888888;
+      --border:          #E8D5D8;
+      --shadow-sm:       0 2px 12px rgba(139,26,43,0.08);
+      --shadow-md:       0 8px 32px rgba(139,26,43,0.14);
+      --shadow-lg:       0 20px 64px rgba(139,26,43,0.18);
+      --radius-sm:       8px;
+      --radius-md:       16px;
+      --radius-lg:       24px;
+      --transition:      0.35s cubic-bezier(0.4,0,0.2,1);
+    }
+
+    /* ============================================================
+       RESET & BASE
+    ============================================================ */
+    *, *::before, *::after { margin:0; padding:0; box-sizing:border-box; }
+    html { scroll-behavior:smooth; font-size:16px; }
+    body {
+      font-family: 'Poppins', sans-serif;
+      color: var(--text-dark);
+      background: var(--white);
+      overflow-x: hidden;
+      -webkit-font-smoothing: antialiased;
+    }
+    a { color:inherit; text-decoration:none; }
+    img { display:block; max-width:100%; }
+    ul { list-style:none; }
+
+    /* ============================================================
+       SCROLL ANIMATIONS
+    ============================================================ */
+    .fade-up   { opacity:0; transform:translateY(36px);  transition:opacity 0.72s ease, transform 0.72s ease; }
+    .fade-left { opacity:0; transform:translateX(-36px); transition:opacity 0.72s ease, transform 0.72s ease; }
+    .fade-right{ opacity:0; transform:translateX(36px);  transition:opacity 0.72s ease, transform 0.72s ease; }
+    .fade-up.visible,
+    .fade-left.visible,
+    .fade-right.visible { opacity:1; transform:none; }
+    .delay-1{transition-delay:0.10s}
+    .delay-2{transition-delay:0.20s}
+    .delay-3{transition-delay:0.30s}
+    .delay-4{transition-delay:0.40s}
+    .delay-5{transition-delay:0.50s}
+    .delay-6{transition-delay:0.60s}
+
+    /* ============================================================
+       UTILITIES
+    ============================================================ */
+    .container { width:100%; max-width:1200px; margin:0 auto; padding:0 24px; }
+
+    .section-label {
+      display:inline-flex; align-items:center; gap:8px;
+      font-size:0.76rem; font-weight:600; letter-spacing:0.13em; text-transform:uppercase;
+      color:var(--burgundy); background:var(--pink-accent);
+      padding:6px 18px; border-radius:50px; margin-bottom:14px;
+    }
+    .section-label i { font-size:0.84rem; }
+
+    .section-title {
+      font-size: clamp(1.75rem, 4vw, 2.65rem);
+      font-weight:700; color:var(--text-dark); line-height:1.2; margin-bottom:14px;
+    }
+    .section-title span { color:var(--burgundy); }
+
+    .section-subtitle {
+      font-size:1rem; color:var(--text-mid); line-height:1.8; max-width:620px;
+    }
+
+    .btn {
+      display:inline-flex; align-items:center; gap:9px;
+      padding:14px 32px; border-radius:50px;
+      font-family:'Poppins',sans-serif; font-size:0.94rem; font-weight:600;
+      cursor:pointer; border:none; transition:var(--transition); white-space:nowrap;
+    }
+    .btn-primary {
+      background:var(--burgundy); color:var(--white);
+      box-shadow:0 5px 22px rgba(139,26,43,0.38);
+    }
+    .btn-primary:hover {
+      background:var(--burgundy-dark); transform:translateY(-2px);
+      box-shadow:0 10px 30px rgba(139,26,43,0.48);
+    }
+    .btn-outline {
+      background:transparent; color:var(--white);
+      border:2px solid rgba(255,255,255,0.65);
+    }
+    .btn-outline:hover {
+      background:rgba(255,255,255,0.12); border-color:var(--white);
+      transform:translateY(-2px);
+    }
+    .btn-wa {
+      background:#25D366; color:var(--white);
+      box-shadow:0 5px 22px rgba(37,211,102,0.38);
+    }
+    .btn-wa:hover {
+      background:#1ebe5d; transform:translateY(-2px);
+      box-shadow:0 10px 30px rgba(37,211,102,0.48);
+    }
+
+    /* ============================================================
+       NAVBAR
+    ============================================================ */
+    #navbar {
+      position:fixed; top:0; left:0; right:0; z-index:1000;
+      padding:20px 0;
+      transition:background var(--transition), padding var(--transition), box-shadow var(--transition);
+    }
+    #navbar.scrolled {
+      background:rgba(255,255,255,0.97);
+      backdrop-filter:blur(14px); -webkit-backdrop-filter:blur(14px);
+      padding:12px 0;
+      box-shadow:0 2px 24px rgba(139,26,43,0.11);
+    }
+    .nav-inner { display:flex; align-items:center; justify-content:space-between; }
+
+    .nav-logo { display:flex; align-items:center; gap:12px; }
+    .nav-logo-icon {
+      width:46px; height:46px; background:var(--burgundy);
+      border-radius:12px; display:flex; align-items:center; justify-content:center;
+      color:var(--white); font-size:1.25rem; transition:var(--transition);
+    }
+    .nav-logo:hover .nav-logo-icon { transform:rotate(-6deg) scale(1.06); }
+    .nav-logo-text { display:flex; flex-direction:column; line-height:1.2; }
+    .nav-logo-name {
+      font-size:1.06rem; font-weight:700; color:var(--white);
+      transition:color var(--transition);
+    }
+    #navbar.scrolled .nav-logo-name { color:var(--burgundy); }
+    .nav-logo-sub {
+      font-size:0.68rem; font-weight:400; letter-spacing:0.09em;
+      text-transform:uppercase; color:rgba(255,255,255,0.72);
+      transition:color var(--transition);
+    }
+    #navbar.scrolled .nav-logo-sub { color:var(--text-light); }
+
+    .nav-links { display:flex; align-items:center; gap:34px; }
+    .nav-links a {
+      font-size:0.88rem; font-weight:500;
+      color:rgba(255,255,255,0.88); transition:color var(--transition);
+      position:relative;
+    }
+    .nav-links a::after {
+      content:''; position:absolute; bottom:-3px; left:0;
+      width:0; height:2px; background:var(--burgundy);
+      transition:width var(--transition); border-radius:2px;
+    }
+    .nav-links a:hover { color:var(--white); }
+    .nav-links a:hover::after { width:100%; }
+    #navbar.scrolled .nav-links a { color:var(--text-mid); }
+    #navbar.scrolled .nav-links a:hover { color:var(--burgundy); }
+
+    .nav-phone {
+      display:flex; align-items:center; gap:7px;
+      font-size:0.88rem; font-weight:600; color:rgba(255,255,255,0.9);
+      transition:color var(--transition);
+    }
+    #navbar.scrolled .nav-phone { color:var(--text-dark); }
+    .nav-phone:hover { color:var(--white) !important; }
+    #navbar.scrolled .nav-phone:hover { color:var(--burgundy) !important; }
+
+    /* Hamburger */
+    .hamburger {
+      display:none; flex-direction:column; gap:5px;
+      cursor:pointer; padding:4px; background:none; border:none;
+    }
+    .hamburger span {
+      display:block; width:24px; height:2px;
+      background:var(--white); border-radius:2px; transition:var(--transition);
+    }
+    #navbar.scrolled .hamburger span { background:var(--text-dark); }
+    .hamburger.open span:nth-child(1) { transform:translateY(7px) rotate(45deg); }
+    .hamburger.open span:nth-child(2) { opacity:0; }
+    .hamburger.open span:nth-child(3) { transform:translateY(-7px) rotate(-45deg); }
+
+    /* Mobile menu */
+    .mobile-menu {
+      display:none; position:fixed;
+      top:74px; left:0; right:0;
+      background:rgba(255,255,255,0.98);
+      backdrop-filter:blur(20px);
+      padding:20px; box-shadow:var(--shadow-md); z-index:999;
+      flex-direction:column; gap:4px;
+      border-top:3px solid var(--pink-accent);
+    }
+    .mobile-menu.open { display:flex; }
+    .mobile-menu a {
+      font-size:1rem; font-weight:500; color:var(--text-dark);
+      padding:12px 16px; border-radius:var(--radius-sm); transition:var(--transition);
+    }
+    .mobile-menu a:hover { background:var(--pink-accent); color:var(--burgundy); }
+    .mobile-wa-link {
+      margin-top:12px !important;
+      display:flex !important; align-items:center; justify-content:center; gap:8px;
+      background:var(--burgundy) !important; color:var(--white) !important;
+      border-radius:var(--radius-sm) !important; font-weight:600 !important;
+    }
+    .mobile-wa-link:hover {
+      background:var(--burgundy-dark) !important;
+    }
+
+    /* ============================================================
+       HERO
+    ============================================================ */
+    #hero {
+      position:relative; min-height:100vh;
+      display:flex; align-items:center; overflow:hidden;
+      background:linear-gradient(135deg, #540F1C 0%, #8B1A2B 48%, #AA2A3D 100%);
+    }
+    .hero-overlay {
+      position:absolute; inset:0; pointer-events:none;
+      background:
+        radial-gradient(ellipse at 18% 55%, rgba(242,212,215,0.11) 0%, transparent 55%),
+        radial-gradient(ellipse at 82% 18%, rgba(255,255,255,0.05) 0%, transparent 40%);
+    }
+    .hero-paw-1 {
+      position:absolute; right:4%; top:8%;
+      font-size:16rem; color:rgba(255,255,255,0.04);
+      pointer-events:none; animation:floatPaw 9s ease-in-out infinite;
+    }
+    .hero-paw-2 {
+      position:absolute; left:-4%; bottom:4%;
+      font-size:11rem; color:rgba(255,255,255,0.04);
+      pointer-events:none; animation:floatPaw 11s ease-in-out infinite reverse;
+    }
+    @keyframes floatPaw {
+      0%,100% { transform:translateY(0) rotate(-4deg); }
+      50%      { transform:translateY(-18px) rotate(4deg); }
+    }
+
+    .hero-content {
+      position:relative; z-index:2;
+      display:grid; grid-template-columns:1fr 1fr;
+      gap:72px; align-items:center;
+      padding:120px 0 80px; width:100%;
+    }
+
+    .hero-badge {
+      display:inline-flex; align-items:center; gap:8px;
+      font-size:0.77rem; font-weight:600; letter-spacing:0.1em; text-transform:uppercase;
+      color:var(--pink-accent);
+      border:1px solid rgba(242,212,215,0.3);
+      background:rgba(242,212,215,0.1);
+      padding:8px 20px; border-radius:50px; margin-bottom:22px;
+    }
+    .hero-title {
+      font-size:clamp(2.3rem, 5vw, 3.9rem); font-weight:800;
+      color:var(--white); line-height:1.1; margin-bottom:14px;
+    }
+    .hero-title .highlight {
+      background:linear-gradient(135deg, #F2D4D7, #FFFFFF);
+      -webkit-background-clip:text; -webkit-text-fill-color:transparent;
+      background-clip:text;
+    }
+    .hero-tagline {
+      font-size:clamp(1rem, 2.5vw, 1.18rem); font-weight:300;
+      color:rgba(255,255,255,0.8); line-height:1.72;
+      margin-bottom:38px; font-style:italic;
+    }
+    .hero-actions {
+      display:flex; flex-wrap:wrap; gap:14px;
+      align-items:center; margin-bottom:40px;
+    }
+    .hero-phone-strip {
+      display:flex; align-items:center; gap:12px;
+      background:rgba(255,255,255,0.1);
+      border:1px solid rgba(255,255,255,0.2);
+      border-radius:50px; padding:12px 26px;
+      backdrop-filter:blur(8px);
+    }
+    .hero-phone-strip i { color:var(--pink-accent); font-size:1.1rem; }
+    .hero-phone-strip span { font-size:1.02rem; font-weight:600; color:var(--white); }
+
+    .hero-features { display:flex; gap:22px; flex-wrap:wrap; margin-top:28px; }
+    .hero-feature {
+      display:flex; align-items:center; gap:7px;
+      font-size:0.84rem; color:rgba(255,255,255,0.73);
+    }
+    .hero-feature i { color:var(--pink-accent); font-size:0.88rem; }
+
+    .hero-image-side { position:relative; display:flex; align-items:center; justify-content:center; }
+    .hero-image-frame { position:relative; width:100%; max-width:520px; }
+    .hero-main-img {
+      width:100%; height:480px; object-fit:cover;
+      border-radius:var(--radius-lg); box-shadow:var(--shadow-lg);
+    }
+    .hero-badge-1 {
+      position:absolute; bottom:-22px; left:-22px;
+      background:var(--white); border-radius:var(--radius-md);
+      padding:16px 22px; box-shadow:var(--shadow-md);
+      display:flex; align-items:center; gap:13px;
+    }
+    .hero-badge-1-icon {
+      width:48px; height:48px; background:var(--pink-accent);
+      border-radius:12px; display:flex; align-items:center; justify-content:center;
+      color:var(--burgundy); font-size:1.3rem;
+    }
+    .hero-badge-1-text strong { display:block; font-size:0.97rem; font-weight:700; color:var(--burgundy); }
+    .hero-badge-1-text span  { font-size:0.74rem; color:var(--text-mid); }
+    .hero-badge-2 {
+      position:absolute; top:22px; right:-22px;
+      background:var(--burgundy); border-radius:var(--radius-md);
+      padding:14px 18px; box-shadow:var(--shadow-md); text-align:center;
+    }
+    .hero-badge-2 strong { display:block; font-size:1.6rem; font-weight:800; color:var(--white); line-height:1; }
+    .hero-badge-2 span    { font-size:0.7rem; color:rgba(255,255,255,0.78); }
+
+    .hero-scroll {
+      position:absolute; bottom:30px; left:50%; transform:translateX(-50%);
+      display:flex; flex-direction:column; align-items:center; gap:5px;
+      color:rgba(255,255,255,0.45); font-size:0.7rem;
+      letter-spacing:0.12em; text-transform:uppercase;
+      animation:bounceY 2.2s ease infinite; z-index:2;
+    }
+    .hero-scroll i { font-size:1rem; }
+    @keyframes bounceY {
+      0%,100% { transform:translateX(-50%) translateY(0); }
+      50%      { transform:translateX(-50%) translateY(9px); }
+    }
+
+    /* ============================================================
+       ABOUT
+    ============================================================ */
+    #about {
+      padding:100px 0; background:var(--white);
+      position:relative; overflow:hidden;
+    }
+    .about-paw {
+      position:absolute; right:-90px; top:50%; transform:translateY(-50%);
+      font-size:20rem; color:var(--pink-accent); opacity:0.22;
+      pointer-events:none;
+    }
+    .about-grid {
+      display:grid; grid-template-columns:1fr 1fr;
+      gap:80px; align-items:center;
+    }
+    .about-images { position:relative; }
+    .about-img-main {
+      width:100%; height:430px; object-fit:cover;
+      border-radius:var(--radius-lg); box-shadow:var(--shadow-md);
+    }
+    .about-img-secondary {
+      position:absolute; bottom:-28px; right:-28px;
+      width:195px; height:195px; object-fit:cover;
+      border-radius:var(--radius-md);
+      border:6px solid var(--white); box-shadow:var(--shadow-md);
+    }
+    .about-pill {
+      position:absolute; top:28px; right:-14px;
+      background:var(--burgundy); color:var(--white);
+      border-radius:50px; padding:10px 20px;
+      font-size:0.8rem; font-weight:600;
+      display:flex; align-items:center; gap:8px; box-shadow:var(--shadow-sm);
+    }
+    .about-paragraph {
+      font-size:0.98rem; color:var(--text-mid); line-height:1.88; margin-bottom:18px;
+    }
+    .about-highlights {
+      display:grid; grid-template-columns:1fr 1fr;
+      gap:14px; margin-top:30px;
+    }
+    .about-highlight {
+      display:flex; align-items:flex-start; gap:12px;
+      padding:15px 16px; background:var(--pink-light);
+      border-radius:var(--radius-sm); border-left:3px solid var(--burgundy);
+    }
+    .about-highlight i { color:var(--burgundy); font-size:1.05rem; margin-top:2px; flex-shrink:0; }
+    .about-highlight strong { display:block; font-size:0.86rem; font-weight:600; color:var(--text-dark); }
+    .about-highlight span   { font-size:0.76rem; color:var(--text-light); }
+
+    /* ============================================================
+       SERVICES
+    ============================================================ */
+    #services {
+      padding:100px 0; background:var(--off-white);
+      position:relative; overflow:hidden;
+    }
+    .services-paw {
+      position:absolute; left:-90px; bottom:-20px;
+      font-size:18rem; color:var(--pink-accent); opacity:0.28;
+      pointer-events:none;
+    }
+    .services-header { text-align:center; margin-bottom:56px; }
+    .services-header .section-subtitle { margin:0 auto; }
+
+    .services-grid {
+      display:grid; grid-template-columns:repeat(4,1fr);
+      gap:22px; position:relative; z-index:1;
+    }
+    .service-card {
+      background:var(--white); border-radius:var(--radius-md);
+      padding:36px 26px; text-align:center;
+      border:1px solid var(--border);
+      transition:var(--transition); position:relative; overflow:hidden;
+    }
+    .service-card::before {
+      content:''; position:absolute; inset:0;
+      background:linear-gradient(135deg, var(--burgundy), var(--burgundy-dark));
+      opacity:0; transition:opacity var(--transition);
+    }
+    .service-card:hover { transform:translateY(-9px); box-shadow:var(--shadow-lg); border-color:transparent; }
+    .service-card:hover::before { opacity:1; }
+
+    .service-icon {
+      position:relative; z-index:1;
+      width:68px; height:68px; background:var(--pink-accent);
+      border-radius:var(--radius-sm);
+      display:flex; align-items:center; justify-content:center;
+      margin:0 auto 18px; font-size:1.75rem; color:var(--burgundy);
+      transition:var(--transition);
+    }
+    .service-card:hover .service-icon { background:rgba(255,255,255,0.18); color:var(--white); }
+    .service-title {
+      position:relative; z-index:1;
+      font-size:0.93rem; font-weight:600; color:var(--text-dark);
+      margin-bottom:9px; transition:color var(--transition);
+    }
+    .service-card:hover .service-title { color:var(--white); }
+    .service-desc {
+      position:relative; z-index:1;
+      font-size:0.8rem; color:var(--text-mid); line-height:1.68;
+      transition:color var(--transition);
+    }
+    .service-card:hover .service-desc { color:rgba(255,255,255,0.8); }
+
+    /* ============================================================
+       WHY US
+    ============================================================ */
+    #why-us {
+      padding:100px 0;
+      background:linear-gradient(135deg, #540F1C 0%, #8B1A2B 60%, #AA2A3D 100%);
+      position:relative; overflow:hidden;
+    }
+    .why-overlay {
+      position:absolute; inset:0; pointer-events:none;
+      background:radial-gradient(ellipse at 72% 50%, rgba(255,255,255,0.04) 0%, transparent 60%);
+    }
+    .why-paw-bg {
+      position:absolute; right:-70px; top:-50px;
+      font-size:22rem; color:rgba(255,255,255,0.04); pointer-events:none;
+    }
+    .why-header { text-align:center; margin-bottom:58px; }
+    .why-header .section-label { background:rgba(242,212,215,0.18); color:var(--pink-accent); }
+    .why-header .section-title { color:var(--white); }
+    .why-header .section-subtitle { margin:0 auto; color:rgba(255,255,255,0.72); }
+
+    .why-grid {
+      display:grid; grid-template-columns:repeat(3,1fr);
+      gap:30px; position:relative; z-index:1;
+    }
+    .why-card {
+      background:rgba(255,255,255,0.08);
+      border:1px solid rgba(255,255,255,0.14);
+      border-radius:var(--radius-lg); padding:48px 34px; text-align:center;
+      backdrop-filter:blur(8px); transition:var(--transition);
+    }
+    .why-card:hover {
+      background:rgba(255,255,255,0.14);
+      transform:translateY(-7px);
+      box-shadow:0 22px 64px rgba(0,0,0,0.22);
+    }
+    .why-icon {
+      width:80px; height:80px; background:rgba(242,212,215,0.15);
+      border:2px solid rgba(242,212,215,0.24); border-radius:50%;
+      display:flex; align-items:center; justify-content:center;
+      margin:0 auto 24px; font-size:2rem; color:var(--pink-accent);
+      transition:var(--transition);
+    }
+    .why-card:hover .why-icon { background:rgba(242,212,215,0.26); transform:scale(1.1); }
+    .why-card h3 { font-size:1.18rem; font-weight:700; color:var(--white); margin-bottom:12px; }
+    .why-card p  { font-size:0.88rem; color:rgba(255,255,255,0.7); line-height:1.8; }
+
+    /* ============================================================
+       GALLERY
+    ============================================================ */
+    #gallery { padding:100px 0; background:var(--white); }
+    .gallery-header { text-align:center; margin-bottom:52px; }
+    .gallery-masonry { columns:3; column-gap:18px; }
+    .gallery-item {
+      break-inside:avoid; margin-bottom:18px;
+      border-radius:var(--radius-md); overflow:hidden;
+      position:relative; cursor:pointer;
+    }
+    .gallery-item img { width:100%; height:280px; object-fit:cover; display:block; transition:transform 0.5s ease; }
+    .gallery-item::after {
+      content:''; position:absolute; inset:0;
+      background:linear-gradient(180deg, transparent 40%, rgba(139,26,43,0.6) 100%);
+      opacity:0; transition:opacity var(--transition);
+    }
+    .gallery-item:hover img { transform:scale(1.07); }
+    .gallery-item:hover::after { opacity:1; }
+    .gallery-item-label {
+      position:absolute; bottom:14px; left:14px; z-index:2;
+      color:var(--white); font-size:0.8rem; font-weight:600;
+      opacity:0; transform:translateY(8px); transition:var(--transition);
+    }
+    .gallery-item:hover .gallery-item-label { opacity:1; transform:translateY(0); }
+
+    /* Lightbox */
+    .lightbox {
+      display:none; position:fixed; inset:0;
+      background:rgba(0,0,0,0.93); z-index:2000;
+      align-items:center; justify-content:center; padding:24px;
+    }
+    .lightbox.open { display:flex; }
+    .lightbox img {
+      max-width:90vw; max-height:88vh;
+      border-radius:var(--radius-md); object-fit:contain;
+    }
+    .lightbox-close {
+      position:absolute; top:22px; right:22px;
+      width:44px; height:44px;
+      background:rgba(255,255,255,0.12); border:none; border-radius:50%;
+      color:var(--white); font-size:1.2rem; cursor:pointer;
+      display:flex; align-items:center; justify-content:center;
+      transition:var(--transition);
+    }
+    .lightbox-close:hover { background:rgba(255,255,255,0.26); }
+
+    /* ============================================================
+       CONTACT
+    ============================================================ */
+    #contact { padding:100px 0; background:var(--off-white); }
+    .contact-header { text-align:center; margin-bottom:54px; }
+    .contact-header .section-subtitle { margin:0 auto; text-align:center; }
+
+    .contact-grid {
+      display:grid; grid-template-columns:1fr 1fr;
+      gap:60px; align-items:start;
+    }
+    .contact-cards { display:flex; flex-direction:column; gap:14px; margin-top:28px; }
+    .contact-card {
+      display:flex; align-items:flex-start; gap:15px;
+      background:var(--white); border-radius:var(--radius-md);
+      padding:20px 22px; border:1px solid var(--border);
+      transition:var(--transition);
+    }
+    .contact-card:hover { border-color:var(--pink-accent); box-shadow:var(--shadow-sm); transform:translateX(4px); }
+    .contact-card-icon {
+      width:46px; height:46px; background:var(--pink-accent);
+      border-radius:var(--radius-sm);
+      display:flex; align-items:center; justify-content:center;
+      color:var(--burgundy); font-size:1.05rem; flex-shrink:0;
+    }
+    .contact-card-body strong {
+      display:block; font-size:0.78rem; font-weight:600;
+      text-transform:uppercase; letter-spacing:0.09em;
+      color:var(--burgundy); margin-bottom:4px;
+    }
+    .contact-card-body span,
+    .contact-card-body a { font-size:0.94rem; color:var(--text-dark); line-height:1.62; }
+    .contact-card-body a:hover { color:var(--burgundy); }
+
+    .wa-block {
+      margin-top:26px; padding:22px 24px;
+      background:linear-gradient(135deg,#e8faf0,#d7f5e5);
+      border-radius:var(--radius-md); border:1px solid #b7e8cb;
+      display:flex; align-items:center; gap:15px;
+    }
+    .wa-block-icon {
+      width:54px; height:54px; background:#25D366; border-radius:50%;
+      display:flex; align-items:center; justify-content:center;
+      color:var(--white); font-size:1.5rem; flex-shrink:0;
+    }
+    .wa-block-text strong { display:block; font-size:0.97rem; font-weight:700; color:#1a7a40; margin-bottom:3px; }
+    .wa-block-text span   { font-size:0.82rem; color:#2d9455; }
+    .wa-block-btn {
+      margin-left:auto;
+      background:#25D366; color:var(--white); border:none;
+      border-radius:50px; padding:12px 22px;
+      font-family:'Poppins',sans-serif; font-size:0.86rem; font-weight:600;
+      cursor:pointer; display:flex; align-items:center; gap:8px;
+      transition:var(--transition); white-space:nowrap; text-decoration:none;
+    }
+    .wa-block-btn:hover { background:#1ebe5d; transform:scale(1.05); }
+
+    .contact-grid { grid-template-columns: 1fr !important; max-width: 680px; margin: 0 auto; }
+
+    /* ============================================================
+       FOOTER
+    ============================================================ */
+    footer { background:#1A0610; padding:58px 0 30px; }
+    .footer-top {
+      display:grid; grid-template-columns:2fr 1fr 1fr;
+      gap:56px; padding-bottom:44px;
+      border-bottom:1px solid rgba(255,255,255,0.07);
+    }
+    .footer-logo { display:flex; align-items:center; gap:12px; margin-bottom:18px; }
+    .footer-logo-icon {
+      width:44px; height:44px; background:var(--burgundy);
+      border-radius:12px; display:flex; align-items:center; justify-content:center;
+      color:var(--white); font-size:1.2rem;
+    }
+    .footer-logo-name { font-size:1.05rem; font-weight:700; color:var(--white); display:block; }
+    .footer-logo-sub  { font-size:0.67rem; color:rgba(255,255,255,0.42); letter-spacing:0.09em; text-transform:uppercase; }
+    .footer-tagline {
+      font-size:0.88rem; color:rgba(255,255,255,0.48);
+      line-height:1.78; margin-bottom:22px; font-style:italic;
+    }
+    .footer-phone {
+      display:inline-flex; align-items:center; gap:8px;
+      font-size:1.02rem; font-weight:600; color:var(--pink-accent);
+      transition:color var(--transition);
+    }
+    .footer-phone:hover { color:var(--white); }
+
+    .footer-col h4 {
+      font-size:0.83rem; font-weight:600; color:var(--white);
+      text-transform:uppercase; letter-spacing:0.11em; margin-bottom:18px;
+    }
+    .footer-col ul { display:flex; flex-direction:column; gap:9px; }
+    .footer-col ul li a {
+      font-size:0.85rem; color:rgba(255,255,255,0.48);
+      transition:color var(--transition); display:flex; align-items:center; gap:6px;
+    }
+    .footer-col ul li a i { font-size:0.72rem; color:var(--burgundy-light); }
+    .footer-col ul li a:hover { color:var(--white); }
+
+    .footer-bottom {
+      display:flex; align-items:center; justify-content:space-between;
+      padding-top:26px; flex-wrap:wrap; gap:10px;
+    }
+    .footer-copy { font-size:0.78rem; color:rgba(255,255,255,0.32); }
+    .footer-copy span { color:var(--burgundy-light); }
+    .footer-heart { font-size:0.78rem; color:rgba(255,255,255,0.32); }
+    .footer-heart i { color:#e84c6b; }
+
+    /* ============================================================
+       FLOATING WHATSAPP
+    ============================================================ */
+    .float-wa {
+      position:fixed; bottom:30px; right:30px; z-index:1500;
+      display:flex; flex-direction:column; align-items:flex-end; gap:11px;
+    }
+    .float-wa-tooltip {
+      background:var(--white); color:var(--text-dark);
+      font-size:0.78rem; font-weight:600;
+      padding:8px 14px; border-radius:50px;
+      box-shadow:var(--shadow-md); white-space:nowrap;
+      border:1px solid var(--border);
+      display:none;
+      animation:fadeInR 0.35s ease both;
+    }
+    @keyframes fadeInR {
+      from{opacity:0;transform:translateX(10px)}
+      to  {opacity:1;transform:translateX(0)}
+    }
+    .float-wa:hover .float-wa-tooltip { display:block; }
+    .float-wa-btn {
+      width:60px; height:60px; background:#25D366; border-radius:50%;
+      display:flex; align-items:center; justify-content:center;
+      color:var(--white); font-size:1.6rem;
+      box-shadow:0 6px 26px rgba(37,211,102,0.46);
+      transition:var(--transition); position:relative;
+    }
+    .float-wa-btn::before {
+      content:''; position:absolute; inset:-6px; border-radius:50%;
+      border:2px solid rgba(37,211,102,0.38);
+      animation:ripple 2.6s ease-in-out infinite;
+    }
+    @keyframes ripple {
+      0%  {transform:scale(1); opacity:1;}
+      100%{transform:scale(1.58); opacity:0;}
+    }
+    .float-wa-btn:hover { background:#1ebe5d; transform:scale(1.1); }
+
+    /* ============================================================
+       RESPONSIVE
+    ============================================================ */
+    @media(max-width:1100px){
+      .services-grid{grid-template-columns:repeat(2,1fr);}
+      .footer-top{grid-template-columns:1fr 1fr;}
+      .footer-brand{grid-column:1/-1;}
+    }
+    @media(max-width:900px){
+      .hero-content{grid-template-columns:1fr;gap:44px;padding-top:96px;text-align:center;}
+      .hero-actions,.hero-features{justify-content:center;}
+      .hero-image-side{display:none;}
+      .about-grid{grid-template-columns:1fr;gap:44px;}
+      .about-images{display:none;}
+      .why-grid{grid-template-columns:1fr;gap:18px;}
+      .gallery-masonry{columns:2;}
+      .contact-grid{grid-template-columns:1fr;}
+      .nav-links,.nav-phone{display:none;}
+      .hamburger{display:flex;}
+    }
+    @media(max-width:600px){
+      .services-grid{grid-template-columns:1fr;}
+      .about-highlights{grid-template-columns:1fr;}
+      .gallery-masonry{columns:1;}
+      .footer-top{grid-template-columns:1fr;gap:32px;}
+      .footer-bottom{flex-direction:column;text-align:center;}
+      .float-wa{bottom:18px;right:18px;}
+      .wa-block{flex-direction:column;}
+      .wa-block-btn{margin-left:0;width:100%;justify-content:center;}
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ==================== NAVBAR ==================== -->
+  <nav id="navbar" role="navigation" aria-label="Ana Navigasyon">
+    <div class="container">
+      <div class="nav-inner">
+
+        <a href="#hero" class="nav-logo" aria-label="Pakvet Ana Sayfa">
+          <div class="nav-logo-icon"><i class="fa-solid fa-paw" aria-hidden="true"></i></div>
+          <div class="nav-logo-text">
+            <span class="nav-logo-name">Pakvet</span>
+            <span class="nav-logo-sub">Veteriner Kliniği</span>
+          </div>
+        </a>
+
+        <ul class="nav-links" role="list">
+          <li><a href="#about">Hakkımızda</a></li>
+          <li><a href="#services">Hizmetler</a></li>
+          <li><a href="#gallery">Galeri</a></li>
+          <li><a href="#contact">İletişim</a></li>
+        </ul>
+
+        <a href="tel:02126401140" class="nav-phone" id="nav-phone" aria-label="Bizi ara: 0212 640 11 40">
+          <i class="fa-solid fa-phone" aria-hidden="true"></i>(0212) 640 11 40
+        </a>
+
+        <button class="hamburger" id="hamburger" aria-label="Menüyü aç veya kapat" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Mobile Menu -->
+  <div class="mobile-menu" id="mobileMenu" role="navigation" aria-label="Mobil Menü">
+    <a href="#about"    class="mobile-nav-link">Hakkımızda</a>
+    <a href="#services" class="mobile-nav-link">Hizmetler</a>
+    <a href="#gallery"  class="mobile-nav-link">Galeri</a>
+    <a href="#contact"  class="mobile-nav-link">İletişim</a>
+    <a href="https://wa.me/902126401140" target="_blank" rel="noopener noreferrer" class="mobile-wa-link">
+      <i class="fa-brands fa-whatsapp" aria-hidden="true"></i>WhatsApp'tan Yazın
+    </a>
+  </div>
+
+  <!-- ==================== HERO ==================== -->
+  <section id="hero" aria-labelledby="hero-title">
+    <div class="hero-overlay" aria-hidden="true"></div>
+    <div class="hero-paw-1" aria-hidden="true"><i class="fa-solid fa-paw"></i></div>
+    <div class="hero-paw-2" aria-hidden="true"><i class="fa-solid fa-paw"></i></div>
+
+    <div class="container">
+      <div class="hero-content">
+
+        <!-- Left -->
+        <div>
+          <div class="hero-badge fade-up">
+            <i class="fa-solid fa-shield-heart" aria-hidden="true"></i>
+            Bayrampaşa'nın Güvenilir Veteriner Kliniği
+          </div>
+          <h1 class="hero-title fade-up delay-1" id="hero-title">
+            <span class="highlight">Pakvet</span><br>Veteriner Kliniği
+          </h1>
+          <p class="hero-tagline fade-up delay-2">
+            "Dostlarınızın Sağlığı Bizim Önceliğimiz"
+          </p>
+          <div class="hero-actions fade-up delay-3">
+            <a href="https://wa.me/902126401140" target="_blank" rel="noopener noreferrer"
+               class="btn btn-wa" id="hero-wa-btn" aria-label="WhatsApp ile bize ulaşın">
+              <i class="fa-brands fa-whatsapp" aria-hidden="true"></i>Bize Ulaşın
+            </a>
+            <a href="tel:02126401140" class="btn btn-outline" id="hero-call-btn" aria-label="Hemen ara">
+              <i class="fa-solid fa-phone" aria-hidden="true"></i>Hemen Ara
+            </a>
+          </div>
+          <div class="hero-phone-strip fade-up delay-4">
+            <i class="fa-solid fa-phone-volume" aria-hidden="true"></i>
+            <span>(0212) 640 11 40</span>
+          </div>
+          <div class="hero-features fade-up delay-5">
+            <div class="hero-feature"><i class="fa-solid fa-circle-check" aria-hidden="true"></i>7/24 Acil Hizmet</div>
+            <div class="hero-feature"><i class="fa-solid fa-circle-check" aria-hidden="true"></i>Uzman Ekip</div>
+            <div class="hero-feature"><i class="fa-solid fa-circle-check" aria-hidden="true"></i>Modern Klinik</div>
+          </div>
+        </div>
+
+        <!-- Right -->
+        <div class="hero-image-side fade-right delay-2">
+          <div class="hero-image-frame">
+            <img
+              class="hero-main-img"
+              src="https://images.unsplash.com/photo-1548199973-03cce0bbc87b?w=800&auto=format&fit=crop&q=80"
+              alt="Pakvet Veteriner Kliniği – Mutlu köpekler"
+              loading="eager" width="800" height="480"
+            />
+            <div class="hero-badge-1">
+              <div class="hero-badge-1-icon"><i class="fa-solid fa-heart-pulse" aria-hidden="true"></i></div>
+              <div class="hero-badge-1-text">
+                <strong>Sağlıklı &amp; Mutlu</strong>
+                <span>Evcil dostlarınız için</span>
+              </div>
+            </div>
+            <div class="hero-badge-2">
+              <strong>7/24</strong>
+              <span>Acil Hizmet</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+    <a href="#about" class="hero-scroll" aria-label="Aşağı kaydır">
+      <span>Keşfet</span>
+      <i class="fa-solid fa-chevron-down" aria-hidden="true"></i>
+    </a>
+  </section>
+
+  <!-- ==================== ABOUT ==================== -->
+  <section id="about" aria-labelledby="about-title">
+    <div class="about-paw" aria-hidden="true"><i class="fa-solid fa-paw"></i></div>
+    <div class="container">
+      <div class="about-grid">
+
+        <!-- Images -->
+        <div class="about-images fade-left">
+          <img
+            class="about-img-main"
+            src="https://images.unsplash.com/photo-1576201836106-db1758fd1c97?w=700&auto=format&fit=crop&q=80"
+            alt="Modern veteriner klinik muayene odası"
+            loading="lazy" width="700" height="430"
+          />
+          <img
+            class="about-img-secondary"
+            src="https://images.unsplash.com/photo-1592194996308-7b43878e84a6?w=400&auto=format&fit=crop&q=80"
+            alt="Büyük gözlü sevimli kedi"
+            loading="lazy" width="400" height="195"
+          />
+          <div class="about-pill">
+            <i class="fa-solid fa-star" aria-hidden="true"></i>7/24 Hizmet Veriyoruz
+          </div>
+        </div>
+
+        <!-- Text -->
+        <div class="fade-right">
+          <span class="section-label">
+            <i class="fa-solid fa-paw" aria-hidden="true"></i>Hakkımızda
+          </span>
+          <h2 class="section-title" id="about-title">Dostlarınıza <span>En İyi Bakımı</span> Sunuyoruz</h2>
+          <p class="about-paragraph">
+            Pakvet Veteriner Kliniği olarak, Bayrampaşa ve tüm İstanbul'daki sevgili dostlarınıza en kaliteli veteriner sağlık hizmetini sunmak için buradayız. Modern tıbbi ekipmanlarımız ve deneyimli veteriner kadromuzla, evcil hayvanlarınızın sağlığını ve mutluluğunu her zaman ön planda tutuyoruz.
+          </p>
+          <p class="about-paragraph">
+            Kliniğimiz, <strong>7/24 acil veteriner hizmeti</strong> ile her an yanınızda. Gece gündüz demeden, dostlarınızın acil sağlık ihtiyaçlarında hızla müdahale ediyoruz. Şehir Parkı Caddesi'ndeki modern kliniğimizde, steril ortamda yapılan muayenelerden gelişmiş cerrahi operasyonlara kadar kapsamlı hizmet sunuyoruz.
+          </p>
+          <p class="about-paragraph">
+            Her hayvanı kendi evcil dostumuz gibi gören, sevgi dolu ve profesyonel yaklaşımımızla İstanbul'un güvenilir veteriner kliniği olmaya devam ediyoruz.
+          </p>
+
+          <div class="about-highlights">
+            <div class="about-highlight fade-up delay-1">
+              <i class="fa-solid fa-clock" aria-hidden="true"></i>
+              <div><strong>7/24 Acil Hizmet</strong><span>Her an yanınızdayız</span></div>
+            </div>
+            <div class="about-highlight fade-up delay-2">
+              <i class="fa-solid fa-microscope" aria-hidden="true"></i>
+              <div><strong>Modern Ekipman</strong><span>İleri teknoloji cihazlar</span></div>
+            </div>
+            <div class="about-highlight fade-up delay-3">
+              <i class="fa-solid fa-user-doctor" aria-hidden="true"></i>
+              <div><strong>Uzman Ekip</strong><span>Deneyimli veteriner hekimler</span></div>
+            </div>
+            <div class="about-highlight fade-up delay-4">
+              <i class="fa-solid fa-heart" aria-hidden="true"></i>
+              <div><strong>Sevgi Dolu Yaklaşım</strong><span>Her hayvan özeldir</span></div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== SERVICES ==================== -->
+  <section id="services" aria-labelledby="services-title">
+    <div class="services-paw" aria-hidden="true"><i class="fa-solid fa-paw"></i></div>
+    <div class="container">
+      <div class="services-header">
+        <span class="section-label fade-up">
+          <i class="fa-solid fa-stethoscope" aria-hidden="true"></i>Hizmetlerimiz
+        </span>
+        <h2 class="section-title fade-up delay-1" id="services-title">Kapsamlı <span>Veteriner Hizmetleri</span></h2>
+        <p class="section-subtitle fade-up delay-2">Evcil dostlarınızın her türlü sağlık ihtiyacını karşılamak için geniş hizmet yelpazemizle yanınızdayız.</p>
+      </div>
+
+      <div class="services-grid">
+        <div class="service-card fade-up delay-1">
+          <div class="service-icon"><i class="fa-solid fa-stethoscope" aria-hidden="true"></i></div>
+          <h3 class="service-title">Genel Muayene &amp; Teşhis</h3>
+          <p class="service-desc">Kapsamlı sağlık kontrolleri ve gelişmiş teşhis yöntemleriyle dostlarınızın sağlık durumunu değerlendiriyoruz.</p>
+        </div>
+        <div class="service-card fade-up delay-2">
+          <div class="service-icon"><i class="fa-solid fa-syringe" aria-hidden="true"></i></div>
+          <h3 class="service-title">Aşılama &amp; Koruyucu Sağlık</h3>
+          <p class="service-desc">Rutin aşılamalar ve koruyucu sağlık programlarıyla evcil hayvanlarınızı hastalıklardan koruyoruz.</p>
+        </div>
+        <div class="service-card fade-up delay-3">
+          <div class="service-icon"><i class="fa-solid fa-scalpel" aria-hidden="true"></i></div>
+          <h3 class="service-title">Cerrahi Operasyonlar</h3>
+          <p class="service-desc">Steril ortamımız ve modern cerrahi ekipmanlarımızla güvenli ve başarılı operasyonlar gerçekleştiriyoruz.</p>
+        </div>
+        <div class="service-card fade-up delay-4">
+          <div class="service-icon"><i class="fa-solid fa-tooth" aria-hidden="true"></i></div>
+          <h3 class="service-title">Diş Temizliği &amp; Bakımı</h3>
+          <p class="service-desc">Profesyonel diş bakımı ile evcil dostlarınızın ağız ve diş sağlığını koruyoruz.</p>
+        </div>
+        <div class="service-card fade-up delay-1">
+          <div class="service-icon"><i class="fa-solid fa-wave-square" aria-hidden="true"></i></div>
+          <h3 class="service-title">Ultrason &amp; Röntgen</h3>
+          <p class="service-desc">İleri görüntüleme teknolojileriyle doğru ve hızlı teşhis için ultrason ve dijital röntgen hizmeti sunuyoruz.</p>
+        </div>
+        <div class="service-card fade-up delay-2">
+          <div class="service-icon"><i class="fa-solid fa-scissors" aria-hidden="true"></i></div>
+          <h3 class="service-title">Pet Kuaförü &amp; Tıraş</h3>
+          <p class="service-desc">Evcil dostlarınızı en güzel halleriyle çıkarmak için profesyonel pet grooming ve tıraş hizmeti.</p>
+        </div>
+        <div class="service-card fade-up delay-3">
+          <div class="service-icon"><i class="fa-solid fa-basket-shopping" aria-hidden="true"></i></div>
+          <h3 class="service-title">Mama &amp; Aksesuar Satışı</h3>
+          <p class="service-desc">Kaliteli mama markaları, vitaminler ve evcil hayvan aksesuarları kliniğimizde satışa sunulmaktadır.</p>
+        </div>
+        <div class="service-card fade-up delay-4">
+          <div class="service-icon"><i class="fa-solid fa-truck-medical" aria-hidden="true"></i></div>
+          <h3 class="service-title">7/24 Acil Veteriner Hizmeti</h3>
+          <p class="service-desc">Gece gündüz, haftasonu dahil her an acil sağlık durumlarında hızla müdahale ediyoruz.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== WHY US ==================== -->
+  <section id="why-us" aria-labelledby="why-title">
+    <div class="why-overlay" aria-hidden="true"></div>
+    <div class="why-paw-bg" aria-hidden="true"><i class="fa-solid fa-paw"></i></div>
+    <div class="container">
+      <div class="why-header">
+        <span class="section-label fade-up">
+          <i class="fa-solid fa-shield-heart" aria-hidden="true"></i>Neden Biz?
+        </span>
+        <h2 class="section-title fade-up delay-1" id="why-title">
+          Pakvet'i <span style="color:var(--pink-accent)">Farklı</span> Kılan Nedir?
+        </h2>
+        <p class="section-subtitle fade-up delay-2">Evcil dostlarınıza en iyi bakımı sunmak için üç temel değerimizle çalışıyoruz.</p>
+      </div>
+      <div class="why-grid">
+        <div class="why-card fade-up delay-1">
+          <div class="why-icon"><i class="fa-solid fa-clock" aria-hidden="true"></i></div>
+          <h3>7/24 Acil Hizmet</h3>
+          <p>Gece gündüz, tatil günleri dahil her an acil durumlarınızda yanınızdayız. Kliniğimiz hiç kapanmıyor; dostlarınız için her zaman hazırız.</p>
+        </div>
+        <div class="why-card fade-up delay-2">
+          <div class="why-icon"><i class="fa-solid fa-microscope" aria-hidden="true"></i></div>
+          <h3>Modern Klinik Altyapı</h3>
+          <p>Dijital röntgen, ultrason ve steril cerrahi ünitelerimizle en güncel tıbbi ekipmanları kullanıyoruz. Dostlarınız en iyi teknolojiyle tedavi ediliyor.</p>
+        </div>
+        <div class="why-card fade-up delay-3">
+          <div class="why-icon"><i class="fa-solid fa-heart" aria-hidden="true"></i></div>
+          <h3>Sevgi Dolu Yaklaşım</h3>
+          <p>Her hayvanı kendi dostumuz gibi görüyoruz. Stressiz muayene ortamı ve sabırlı, şefkatli yaklaşımımızla evcil dostlarınız burada kendini güvende hissediyor.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== GALLERY ==================== -->
+  <section id="gallery" aria-labelledby="gallery-title">
+    <div class="container">
+      <div class="gallery-header">
+        <span class="section-label fade-up">
+          <i class="fa-solid fa-images" aria-hidden="true"></i>Galeri
+        </span>
+        <h2 class="section-title fade-up delay-1" id="gallery-title">Kliniğimizden <span>Kareler</span></h2>
+        <p class="section-subtitle fade-up delay-2" style="margin:0 auto;text-align:center;">Dostlarımızla birlikte güzel anlar yaşıyoruz.</p>
+      </div>
+
+      <div class="gallery-masonry fade-up delay-1">
+
+        <div class="gallery-item" role="button" tabindex="0" aria-label="Galeri: Mutlu Labrador köpeği">
+          <img src="https://images.unsplash.com/photo-1587300003388-59208cc962cb?w=600&auto=format&fit=crop&q=80"
+               alt="Mutlu Labrador köpeği" loading="lazy" width="600" height="280" />
+          <span class="gallery-item-label">Mutlu Dostlar</span>
+        </div>
+
+        <div class="gallery-item" role="button" tabindex="0" aria-label="Galeri: Oynayan köpekler">
+          <img src="https://images.unsplash.com/photo-1548199973-03cce0bbc87b?w=600&auto=format&fit=crop&q=80"
+               alt="İki köpek birlikte oynuyor" loading="lazy" width="600" height="280" />
+          <span class="gallery-item-label">Oyuncu Dostlar</span>
+        </div>
+
+        <div class="gallery-item" role="button" tabindex="0" aria-label="Galeri: Sevimli turuncu kedi">
+          <img src="https://images.unsplash.com/photo-1514888286974-6c03e2ca1dba?w=600&auto=format&fit=crop&q=80"
+               alt="Sevimli turuncu kedi" loading="lazy" width="600" height="280" />
+          <span class="gallery-item-label">Sevimli Kediler</span>
+        </div>
+
+        <div class="gallery-item" role="button" tabindex="0" aria-label="Galeri: Yavru kedi">
+          <img src="https://images.unsplash.com/photo-1615789591457-74a63395c990?w=600&auto=format&fit=crop&q=80"
+               alt="Sevimli yavru kedi" loading="lazy" width="600" height="280" />
+          <span class="gallery-item-label">Yavru Dostlar</span>
+        </div>
+
+        <div class="gallery-item" role="button" tabindex="0" aria-label="Galeri: Köpek ve kedi birlikte">
+          <img src="https://images.unsplash.com/photo-1450778869180-41d0601e046e?w=600&auto=format&fit=crop&q=80"
+               alt="Köpek ve kedi birlikte" loading="lazy" width="600" height="280" />
+          <span class="gallery-item-label">Dost Canlar</span>
+        </div>
+
+        <div class="gallery-item" role="button" tabindex="0" aria-label="Galeri: Tatlı kedi portresi">
+          <img src="https://images.unsplash.com/photo-1574158622682-e40e69881006?w=600&auto=format&fit=crop&q=80"
+               alt="Tatlı kedi portresi" loading="lazy" width="600" height="280" />
+          <span class="gallery-item-label">Tatlı Kediler</span>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Lightbox -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Büyütülmüş fotoğraf">
+    <button class="lightbox-close" id="lightbox-close" aria-label="Kapat">
+      <i class="fa-solid fa-xmark" aria-hidden="true"></i>
+    </button>
+    <img src="" alt="" id="lightbox-img" />
+  </div>
+
+  <!-- ==================== CONTACT ==================== -->
+  <section id="contact" aria-labelledby="contact-title">
+    <div class="container">
+      <div class="contact-header">
+        <span class="section-label fade-up">
+          <i class="fa-solid fa-location-dot" aria-hidden="true"></i>İletişim
+        </span>
+        <h2 class="section-title fade-up delay-1" id="contact-title">Bize <span>Ulaşın</span></h2>
+        <p class="section-subtitle fade-up delay-2">Her türlü soru ve randevu için bize ulaşabilirsiniz. 7/24 hizmetinizdeyiz.</p>
+      </div>
+
+      <div class="contact-grid">
+
+        <!-- Info -->
+        <div class="fade-left">
+          <div class="contact-cards">
+            <div class="contact-card">
+              <div class="contact-card-icon"><i class="fa-solid fa-location-dot" aria-hidden="true"></i></div>
+              <div class="contact-card-body">
+                <strong>Adresimiz</strong>
+                <span>Yıldırım, Şehir Parkı Caddesi No:55 -1,<br>34045 Bayrampaşa / İstanbul</span>
+              </div>
+            </div>
+            <div class="contact-card">
+              <div class="contact-card-icon"><i class="fa-solid fa-phone" aria-hidden="true"></i></div>
+              <div class="contact-card-body">
+                <strong>Telefon</strong>
+                <a href="tel:02126401140" id="contact-phone-link">(0212) 640 11 40</a>
+              </div>
+            </div>
+            <div class="contact-card">
+              <div class="contact-card-icon"><i class="fa-solid fa-clock" aria-hidden="true"></i></div>
+              <div class="contact-card-body">
+                <strong>Çalışma Saatleri</strong>
+                <span>7 Gün 24 Saat Açık</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="wa-block fade-up delay-3">
+            <div class="wa-block-icon"><i class="fa-brands fa-whatsapp" aria-hidden="true"></i></div>
+            <div class="wa-block-text">
+              <strong>WhatsApp ile Yazın</strong>
+              <span>Hızlı yanıt için WhatsApp tercih edebilirsiniz</span>
+            </div>
+            <a href="https://wa.me/902126401140" target="_blank" rel="noopener noreferrer"
+               class="wa-block-btn" id="contact-wa-btn" aria-label="WhatsApp'ı aç">
+              <i class="fa-brands fa-whatsapp" aria-hidden="true"></i>WhatsApp'ı Aç
+            </a>
+          </div>
+        </div>
+
+
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== FOOTER ==================== -->
+  <footer role="contentinfo">
+    <div class="container">
+      <div class="footer-top">
+
+        <div class="footer-brand">
+          <div class="footer-logo">
+            <div class="footer-logo-icon"><i class="fa-solid fa-paw" aria-hidden="true"></i></div>
+            <div>
+              <span class="footer-logo-name">Pakvet</span>
+              <span class="footer-logo-sub">Veteriner Kliniği</span>
+            </div>
+          </div>
+          <p class="footer-tagline">"Dostlarınızın Sağlığı Bizim Önceliğimiz"</p>
+          <a href="tel:02126401140" class="footer-phone" id="footer-phone" aria-label="Bizi ara">
+            <i class="fa-solid fa-phone" aria-hidden="true"></i>(0212) 640 11 40
+          </a>
+        </div>
+
+        <div class="footer-col">
+          <h4>Hızlı Bağlantılar</h4>
+          <ul>
+            <li><a href="#about">   <i class="fa-solid fa-chevron-right" aria-hidden="true"></i>Hakkımızda</a></li>
+            <li><a href="#services"><i class="fa-solid fa-chevron-right" aria-hidden="true"></i>Hizmetler</a></li>
+            <li><a href="#gallery"> <i class="fa-solid fa-chevron-right" aria-hidden="true"></i>Galeri</a></li>
+            <li><a href="#contact"> <i class="fa-solid fa-chevron-right" aria-hidden="true"></i>İletişim</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Hizmetlerimiz</h4>
+          <ul>
+            <li><a href="#services"><i class="fa-solid fa-chevron-right" aria-hidden="true"></i>Genel Muayene</a></li>
+            <li><a href="#services"><i class="fa-solid fa-chevron-right" aria-hidden="true"></i>Aşılama</a></li>
+            <li><a href="#services"><i class="fa-solid fa-chevron-right" aria-hidden="true"></i>Cerrahi Operasyonlar</a></li>
+            <li><a href="#services"><i class="fa-solid fa-chevron-right" aria-hidden="true"></i>7/24 Acil Hizmet</a></li>
+          </ul>
+        </div>
+
+      </div>
+
+      <div class="footer-bottom">
+        <p class="footer-copy">&copy; 2025 <span>Pakvet Veteriner Kliniği</span>. Tüm hakları saklıdır.</p>
+        <p class="footer-heart">Evcil dostlarınıza <i class="fa-solid fa-heart" aria-hidden="true"></i> ile yapıldı</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ==================== FLOATING WHATSAPP ==================== -->
+  <div class="float-wa">
+    <div class="float-wa-tooltip">WhatsApp'tan yazın!</div>
+    <a
+      href="https://wa.me/902126401140"
+      target="_blank"
+      rel="noopener noreferrer"
+      class="float-wa-btn"
+      id="float-wa-btn"
+      aria-label="WhatsApp ile Pakvet'e ulaşın"
+    >
+      <i class="fa-brands fa-whatsapp" aria-hidden="true"></i>
+    </a>
+  </div>
+
+  <!-- ==================== JAVASCRIPT ==================== -->
+  <script>
+    'use strict';
+
+    /* --- Navbar scroll --- */
+    var navbar = document.getElementById('navbar');
+    function onScroll() {
+      if (window.scrollY > 60) { navbar.classList.add('scrolled'); }
+      else                     { navbar.classList.remove('scrolled'); }
+    }
+    window.addEventListener('scroll', onScroll, { passive: true });
+    onScroll();
+
+    /* --- Hamburger --- */
+    var hamburger  = document.getElementById('hamburger');
+    var mobileMenu = document.getElementById('mobileMenu');
+    var mobileNavLinks = document.querySelectorAll('.mobile-nav-link');
+
+    hamburger.addEventListener('click', function () {
+      var open = mobileMenu.classList.toggle('open');
+      hamburger.classList.toggle('open', open);
+      hamburger.setAttribute('aria-expanded', String(open));
+      document.body.style.overflow = open ? 'hidden' : '';
+    });
+
+    mobileNavLinks.forEach(function (link) {
+      link.addEventListener('click', function () {
+        mobileMenu.classList.remove('open');
+        hamburger.classList.remove('open');
+        hamburger.setAttribute('aria-expanded', 'false');
+        document.body.style.overflow = '';
+      });
+    });
+
+    document.addEventListener('click', function (e) {
+      if (!navbar.contains(e.target) && !mobileMenu.contains(e.target)) {
+        mobileMenu.classList.remove('open');
+        hamburger.classList.remove('open');
+        hamburger.setAttribute('aria-expanded', 'false');
+        document.body.style.overflow = '';
+      }
+    });
+
+    /* --- Scroll animations --- */
+    var animated = document.querySelectorAll('.fade-up, .fade-left, .fade-right');
+    var observer = new IntersectionObserver(function (entries) {
+      entries.forEach(function (entry) {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('visible');
+          observer.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.12, rootMargin: '0px 0px -36px 0px' });
+    animated.forEach(function (el) { observer.observe(el); });
+
+    /* --- Gallery lightbox --- */
+    var galleryItems  = document.querySelectorAll('.gallery-item');
+    var lightbox      = document.getElementById('lightbox');
+    var lightboxImg   = document.getElementById('lightbox-img');
+    var lightboxClose = document.getElementById('lightbox-close');
+
+    function openLB(src, alt) {
+      lightboxImg.src = src;
+      lightboxImg.alt = alt;
+      lightbox.classList.add('open');
+      document.body.style.overflow = 'hidden';
+      lightboxClose.focus();
+    }
+    function closeLB() {
+      lightbox.classList.remove('open');
+      lightboxImg.src = '';
+      document.body.style.overflow = '';
+    }
+
+    galleryItems.forEach(function (item) {
+      var img = item.querySelector('img');
+      item.addEventListener('click', function () { openLB(img.src, img.alt); });
+      item.addEventListener('keydown', function (e) {
+        if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); openLB(img.src, img.alt); }
+      });
+    });
+
+    lightboxClose.addEventListener('click', closeLB);
+    lightbox.addEventListener('click', function (e) { if (e.target === lightbox) closeLB(); });
+    document.addEventListener('keydown', function (e) {
+      if (e.key === 'Escape' && lightbox.classList.contains('open')) closeLB();
+    });
+
+    /* --- Smooth scroll for anchor links --- */
+    document.querySelectorAll('a[href^="#"]').forEach(function (anchor) {
+      anchor.addEventListener('click', function (e) {
+        var href   = this.getAttribute('href');
+        var target = document.querySelector(href);
+        if (target) {
+          e.preventDefault();
+          var offset = navbar.offsetHeight + 14;
+          var top    = target.getBoundingClientRect().top + window.scrollY - offset;
+          window.scrollTo({ top: top, behavior: 'smooth' });
+        }
+      });
+    });
+  </script>
+
+</body>
+</html>
